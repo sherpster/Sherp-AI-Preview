@@ -8,7 +8,7 @@ SherpAI is an integrated Physical AI and geospatial intelligence platform unifyi
 >
 > **Developer:** Tseten Sherpa ([github.com/sherpster](https://github.com/sherpster))
 >
-> **Source Code:** **Source code is private — available upon request for technical interviews and implementation reviews.**
+> **Source Code:** **Source code is private — available upon request.**
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-black?logo=next.js)
 ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
